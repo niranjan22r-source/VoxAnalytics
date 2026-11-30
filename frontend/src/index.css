@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 245 247 246;
+  --surface-alt: 255 255 255;
+  --surface-raised: 255 255 255;
+  --ink: 24 33 31;
+  --ink-muted: 90 104 100;
+  --ink-faint: 135 147 144;
+  --border: 220 228 225;
+  --border-strong: 195 207 202;
+  --accent: 15 118 110;
+  --accent-soft: 230 244 242;
+  --accent-fg: 255 255 255;
+  --danger: 185 28 28;
+  --success: 21 128 61;
+  --warn: 180 83 9;
+  color-scheme: light;
+}
+
+.dark {
+  --surface: 18 24 22;
+  --surface-alt: 24 32 29;
+  --surface-raised: 29 38 35;
+  --ink: 237 242 240;
+  --ink-muted: 170 184 179;
+  --ink-faint: 126 141 136;
+  --border: 42 54 50;
+  --border-strong: 58 73 68;
+  --accent: 45 212 191;
+  --accent-soft: 22 49 45;
+  --accent-fg: 16 34 32;
+  --danger: 248 113 113;
+  --success: 74 222 128;
+  --warn: 251 191 36;
+  color-scheme: dark;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: 'IBM Plex Sans', ui-sans-serif, system-ui, sans-serif;
+  background: rgb(var(--surface));
+  color: rgb(var(--ink));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+@layer components {
+  .panel {
+    @apply bg-surface-alt border border-border rounded-xl shadow-panel;
+  }
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-colors duration-150 disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-accent-fg hover:opacity-90;
+  }
+  .btn-secondary {
+    @apply btn border border-border bg-surface-alt text-ink hover:bg-surface;
+  }
+  .btn-ghost {
+    @apply btn text-ink-muted hover:text-ink hover:bg-surface;
+  }
+  .input {
+    @apply w-full rounded-lg border border-border bg-surface-alt px-3 py-2 text-sm text-ink placeholder:text-ink-faint focus:outline-none focus:ring-2 focus:ring-accent/30 focus:border-accent;
+  }
+  .label {
+    @apply block text-sm font-medium text-ink mb-1;
+  }
+}
+
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgb(var(--border-strong)); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: rgb(var(--ink-faint)); }
+
+@keyframes pulse-ring {
+  0% { transform: scale(1); opacity: 0.6; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+.animate-pulse-ring {
+  animation: pulse-ring 1.4s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}

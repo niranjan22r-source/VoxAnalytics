@@ -1,0 +1,42 @@
+OrderID,Date,Region,Category,Product,Units,UnitPrice,Revenue,CustomerSegment
+1001,2025-01-05,Chennai,Electronics,Laptop Pro,3,72000,216000,Corporate
+1002,2025-01-12,Bangalore,Electronics,Wireless Mouse,25,1200,30000,Consumer
+1003,2025-01-18,Mumbai,Furniture,Office Chair,8,8500,68000,Corporate
+1004,2025-02-02,Delhi,Electronics,Monitor 24,10,15000,150000,Home Office
+1005,2025-02-10,Chennai,Furniture,Standing Desk,4,22000,88000,Corporate
+1006,2025-02-14,Bangalore,Office Supplies,Printer Paper,50,450,22500,Consumer
+1007,2025-03-01,Mumbai,Electronics,Laptop Pro,2,72000,144000,Corporate
+1008,2025-03-08,Delhi,Furniture,Office Chair,6,8500,51000,Home Office
+1009,2025-03-15,Chennai,Office Supplies,Ink Cartridge,30,900,27000,Consumer
+1010,2025-03-22,Bangalore,Electronics,Headset,15,3500,52500,Consumer
+1011,2025-04-03,Mumbai,Electronics,Monitor 24,7,15000,105000,Corporate
+1012,2025-04-11,Delhi,Office Supplies,Printer Paper,40,450,18000,Home Office
+1013,2025-04-19,Chennai,Electronics,Wireless Mouse,20,1200,24000,Consumer
+1014,2025-05-02,Bangalore,Furniture,Standing Desk,3,22000,66000,Corporate
+1015,2025-05-09,Mumbai,Office Supplies,Ink Cartridge,25,900,22500,Consumer
+1016,2025-05-16,Delhi,Electronics,Laptop Pro,4,72000,288000,Corporate
+1017,2025-06-01,Chennai,Furniture,Office Chair,10,8500,85000,Home Office
+1018,2025-06-10,Bangalore,Electronics,Monitor 24,5,15000,75000,Consumer
+1019,2025-06-18,Mumbai,Furniture,Standing Desk,2,22000,44000,Corporate
+1020,2025-06-25,Delhi,Office Supplies,Ink Cartridge,,900,,Consumer
+1021,2025-07-04,Chennai,Electronics,Headset,18,3500,63000,Corporate
+1022,2025-07-12,Bangalore,Furniture,Office Chair,7,8500,59500,Home Office
+1023,2025-07-20,Mumbai,Electronics,Wireless Mouse,22,1200,26400,Consumer
+1024,2025-08-03,Delhi,Electronics,Monitor 24,9,15000,135000,Corporate
+1025,2025-08-11,Chennai,Office Supplies,Printer Paper,60,450,27000,Consumer
+1026,2025-08-19,Bangalore,Electronics,Laptop Pro,1,72000,72000,Corporate
+1027,2025-09-02,Mumbai,Furniture,Office Chair,5,8500,42500,Home Office
+1028,2025-09-10,Delhi,Furniture,Standing Desk,6,22000,132000,Corporate
+1029,2025-09-18,Chennai,Electronics,Monitor 24,8,15000,120000,Consumer
+1030,2025-10-05,Bangalore,Office Supplies,Ink Cartridge,35,900,31500,Home Office
+1031,2025-10-13,Mumbai,Electronics,Headset,12,3500,42000,Consumer
+1032,2025-10-21,Delhi,Electronics,Wireless Mouse,28,1200,33600,Corporate
+1033,2025-11-02,Chennai,Furniture,Standing Desk,5,22000,110000,Corporate
+1034,2025-11-10,Bangalore,Electronics,Monitor 24,11,15000,165000,Corporate
+1035,2025-11-18,Mumbai,Office Supplies,Printer Paper,45,450,20250,Consumer
+1036,2025-12-01,Delhi,Electronics,Laptop Pro,5,72000,360000,Corporate
+1037,2025-12-09,Chennai,Electronics,Headset,20,3500,70000,Home Office
+1038,2025-12-17,Bangalore,Furniture,Office Chair,9,8500,76500,Consumer
+1039,2025-12-24,Mumbai,Electronics,Monitor 24,6,15000,90000,Corporate
+1040,2025-12-28,Delhi,Office Supplies,Ink Cartridge,15,900,13500,Consumer
+1001,2025-01-05,Chennai,Electronics,Laptop Pro,3,72000,216000,Corporate
